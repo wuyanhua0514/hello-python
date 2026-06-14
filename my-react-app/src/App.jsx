@@ -106,7 +106,7 @@ function AppLayout({ user, onLogout }) {
   return (
     <Layout className="app-layout">
       <Sider>
-        <div className="logo">Todo Admin</div>
+        <div className="logo">Hello World</div>
         <Menu
           theme="dark"
           mode="inline"
